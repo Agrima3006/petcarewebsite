@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Kingdoms | Pet Care Portal</title>
+<style>
+/* General page styling */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #333; background: #faf9fb; line-height: 1.6; }
+header { background: #fff; border-bottom: 2px solid #ded2e4; padding: 18px 8%; }
+header h1 { margin: 0; color: #735b80; font-size: 28px; }
+nav { margin-top: 10px; display: flex; gap: 16px; flex-wrap: wrap; }
+nav a { color: #51435a; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #aa8553; text-decoration: underline; }
+main { width: 84%; max-width: 850px; margin: auto; }
+section { padding: 28px 0; border-bottom: 1px solid #e8e3eb; }
+h2 { color: #665272; margin-bottom: 12px; }
+h3 { color: #51445a; margin-bottom: 6px; }
+p { margin-top: 6px; }
+.hero { background: #f1e9f0; padding: 45px 25px; margin-top: 24px; border-radius: 8px; }
+.hero h2 { font-size: 32px; margin-top: 0; }
+.button { display: inline-block; background: #745d82; color: white; padding: 10px 18px; border: 0; border-radius: 4px; text-decoration: none; cursor: pointer; }
+.button:hover { background: #5d486b; }
+.card { background: white; border: 1px solid #e1dce4; border-left: 4px solid #b59b70; border-radius: 5px; padding: 14px 18px; margin: 12px 0; }
+.card h3 { margin-top: 0; }
+.small { color: #666; font-size: 14px; }
+label { display: block; font-weight: bold; margin: 12px 0 5px; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #c9c1ce; border-radius: 4px; font: inherit; background: white; }
+textarea { min-height: 70px; }
+fieldset { border: 1px solid #ded5e2; padding: 16px; margin: 14px 0; border-radius: 5px; }
+legend { color: #665272; font-weight: bold; padding: 0 5px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { text-align: left; padding: 10px; border: 1px solid #ddd6e0; }
+th { background: #eee5f0; }
+.notice { background: #f6f0e6; padding: 12px; border-left: 4px solid #b59b70; }
+footer { text-align: center; background: #51445a; color: white; padding: 22px; }
+footer a { color: #f1d9ee; }
+@media (max-width: 600px) {
+  main { width: 92%; }
+  header { padding: 16px 4%; }
+  .hero h2 { font-size: 25px; }
+  nav { gap: 10px; }
+  th, td { padding: 6px; font-size: 13px; }
+}
+</style>
+</head>
+<body>
+<!-- Navigation bar -->
+<header>
+<h1>Pet Kingdoms</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#providers">Providers</a>
+<a href="#register">Register</a>
+<a href="#pets">Pet Profiles</a>
+<a href="#booking">Booking</a>
+<a href="#dashboard">Dashboard</a>
+</nav>
+</header>
+<main>
+<!-- Home section -->
+<section id="home" class="hero">
+<h2>Better Care for Every Pet</h2>
+<p>Find trusted pet care services, explore providers, and plan appointments in one place.</p>
+<a class="button" href="#booking">Request an Appointment</a>
+</section>
+<!-- About section -->
+<section id="about">
+<h2>About Pet Kingdoms</h2>
+<p>Pet Kingdoms connects pet owners with veterinarians, groomers, trainers, and other pet care providers. Our goal is to make pet care easier to discover and organize.</p>
+<p>This student project shows how registration, pet profiles, appointment scheduling, service history, and provider management can be organized in one portal.</p>
+</section>
+<!-- Services section -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="card"><h3>Veterinary Consultation</h3><p>General health checkups and pet care advice.</p></div>
+<div class="card"><h3>Grooming and Pet Wash</h3><p>Bathing, cleaning, and coat care.</p></div>
+<div class="card"><h3>Hair and Nail Trimming</h3><p>Basic grooming services for your pet.</p></div>
+<div class="card"><h3>Pet Training</h3><p>Guidance for behavior and basic commands.</p></div>
+<div class="card"><h3>Pet Accessories</h3><p>Explore collars, toys, brushes, and pet essentials.</p></div>
+</section>
+<!-- Provider profiles and sample availability -->
+<section id="providers">
+<h2>Service Providers</h2>
+<p class="small">The providers and times below are examples for this project.</p>
+<div class="card"><h3>Dr. Meera Sharma</h3><p>Veterinarian | General checkups</p><p class="small">Sample availability: Monday, 10 AM–1 PM</p></div>
+<div class="card"><h3>Happy Paws Grooming</h3><p>Groomer | Wash, hair trim, nail trim</p><p class="small">Sample availability: Tuesday, 11 AM–4 PM</p></div>
+<div class="card"><h3>Good Pet Training</h3><p>Trainer | Basic obedience training</p><p class="small">Sample availability: Friday, 2 PM–5 PM</p></div>
+</section>
+<!-- Registration form -->
+<section id="register">
+<h2>User Registration</h2>
+<p>Owners and providers can enter their basic details below.</p>
+<form onsubmit="alert('Registration submitted successfully! (Demo only — no details were sent.)'); return false;">
+<label for="fullname">Full Name</label>
+<input id="fullname" type="text" placeholder="Enter your name" required>
+<label for="email">Email Address</label>
+<input id="email" type="email" placeholder="Enter your email" required>
+<label for="role">Register As</label>
+<select id="role" required><option value="">Choose a role</option><option>Pet Owner</option><option>Service Provider</option></select>
+<label for="phone">Phone Number</label>
+<input id="phone" type="tel" placeholder="Enter phone number">
+<p class="small">Demo only: clicking submit shows a confirmation message; details are not sent or stored.</p>
+<button class="button" type="submit">Submit Registration</button>
+</form>
+</section>
+<!-- Pet profile form -->
+<section id="pets">
+<h2>Pet Profile</h2>
+<p>Keep important information about your pet together.</p>
+<form onsubmit="alert('Pet profile submitted successfully! (Demo only — no details were saved.)'); return false;">
+<fieldset>
+<legend>Pet Information</legend>
+<label for="petname">Pet Name</label>
+<input id="petname" type="text" required>
+<label for="pettype">Pet Type</label>
+<select id="pettype"><option>Dog</option><option>Cat</option><option>Bird</option><option>Other</option></select>
+<label for="breed">Breed</label>
+<input id="breed" type="text">
+<label for="age">Age (years)</label>
+<input id="age" type="number" min="0">
+<label for="notes">Care Notes</label>
+<textarea id="notes" placeholder="Allergies or special instructions"></textarea>
+</fieldset>
+<p class="small">Demo only: clicking submit shows a confirmation message; pet profiles are not saved.</p>
+<button class="button" type="submit">Submit Pet Profile</button>
+</form>
+</section>
+<!-- Appointment booking form -->
+<section id="booking">
+<h2>Appointment Booking</h2>
+<p>Choose a service, preferred provider, date, and time.</p>
+<form onsubmit="alert('Appointment request submitted successfully! (Demo only — no booking was made.)'); return false;">
+<label for="bookingpet">Pet Name</label>
+<input id="bookingpet" type="text" required>
+<label for="service">Select Service</label>
+<select id="service"><option>Veterinary Consultation</option><option>Pet Wash</option><option>Hair Trim</option><option>Nail Trim</option><option>Pet Training</option><option>Pet Accessories Enquiry</option></select>
+<label for="provider">Select Provider</label>
+<select id="provider"><option>Dr. Meera Sharma</option><option>Happy Paws Grooming</option><option>Good Pet Training</option></select>
+<label for="date">Preferred Date</label>
+<input id="date" type="date" required>
+<label for="time">Preferred Time</label>
+<input id="time" type="time" required>
+<p class="small">Demo only: clicking submit shows a confirmation message; no appointment is booked.</p>
+<button class="button" type="submit">Submit Appointment Request</button>
+</form>
+</section>
+<!-- Scheduling, history and dashboards -->
+<section id="dashboard">
+<h2>Appointment &amp; Management Dashboard</h2>
+<p>This section illustrates the information different users would manage in a complete portal.</p>
+<h3>Appointment Schedule</h3>
+<table>
+<tr><th>Pet</th><th>Service</th><th>Status</th></tr>
+<tr><td>Bruno</td><td>Pet Wash</td><td>Upcoming</td></tr>
+<tr><td>Milo</td><td>Checkup</td><td>Completed</td></tr>
+</table>
+<h3>Notifications &amp; Reminders</h3>
+<p class="notice">Example reminder: Bruno has a pet wash appointment coming up.</p>
+<h3>Service History &amp; Pet Records</h3>
+<div class="card"><p><strong>Milo:</strong> General checkup completed. Care note: routine follow-up recommended.</p></div>
+<h3>Provider Management</h3>
+<div class="card"><p>Providers would manage profiles, services, schedules, appointment requests, and care notes here.</p></div>
+<h3>Admin Overview</h3>
+<div class="card"><p>Admin would review registered users, providers, service listings, and appointment activity here.</p></div>
+<p class="small">All dashboard entries are sample information, not live records.</p>
+</section>
+</main>
+<footer>
+<p><strong>Pet Kingdoms</strong> | Caring for every companion</p>
+<p>Contact: <a href="mailto:kuhupihu@gmail.com">kuhupihu@gmail.com</a></p>
+<p>&copy; 2026 Pet Kingdoms. Student project demonstration.</p>
+</footer>
+</body>
+</html>
